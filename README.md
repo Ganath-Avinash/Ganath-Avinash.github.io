@@ -1,108 +1,21 @@
-# 🖼️ Wallpaper & Stock Image Platform
+# Wits & Bytes
 
----
+**A wallpaper and stock image site with more than 300 pictures, sorted by theme.** My capstone project for the User Interface Design course.
 
-## 📌 Project Overview
+**[Visit the site](https://ganathavinash.me)**
 
-This project is a fully functional **Wallpaper & Stock Image Website**, developed as my **User Interface Design (UID) Capstone Project**.
+- **Themes:** nature, games, anime, aesthetic, and transparent PNGs, with one page that shows everything
+- **Accounts:** sign-up and log-in with Firebase
+- **Contact form:** sends through Web3Forms, so no server is needed
 
-Inspired by platforms like Pexels and Pinterest, this website focuses heavily on:
+Built with plain HTML, CSS and JavaScript, and hosted on GitHub Pages.
 
-- Clean and modern UI design  
-- Smooth user experience  
-- Responsive layout  
-- Functional authentication system  
-- Organized image categories  
+## Run it
 
-The platform currently hosts **300+ images**, and the collection continues to grow.
+```bash
+git clone https://github.com/Ganath-Avinash/Ganath-Avinash.github.io.git
+cd Ganath-Avinash.github.io
+python -m http.server 8000     # http://localhost:8000
+```
 
----
-
-## 🚀 Key Features
-
-- 🖼️ Large image gallery (300+ images)
-- 📂 Separate sections based on image genres
-- 🔎 Dedicated total gallery view
-- 🔐 Login & Signup functionality
-- 🔥 Firebase database integration
-- 📩 Contact form powered by Web3Forms
-- 📱 Fully responsive design
-- ⚡ Optimized performance and smooth navigation
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5  
-- CSS3  
-- JavaScript 
-- Firebase (Authentication & Database)  
-- Web3Forms (Contact Form Handling)
-
----
-
-## 🔒 Authentication & Database
-
-Firebase is used for:
-
-- User Signup & Login  
-- Storing user authentication data  
-- Managing secure access  
-
----
-
-## 📩 Contact System
-
-Web3Forms is integrated to:
-
-- Handle contact form submissions  
-- Process messages without requiring a backend server  
-
----
-
-## 🎨 UI & Design Focus
-
-This project primarily emphasizes:
-
-- Modern UI aesthetics  
-- Organized layout structure  
-- Smooth navigation experience  
-- Optimized responsiveness for different devices  
-- Clean component structuring  
-
-
----
-
-## 📈 Learning Outcomes
-
-Through this capstone project, I gained:
-
-- Hands-on experience building a large-scale frontend project  
-- Understanding of authentication workflows  
-- Experience integrating third-party services (Firebase & Web3Forms)  
-- Improved UI/UX design skills  
-- Experience managing and organizing large image datasets  
-- Performance optimization techniques  
-
----
-
-## 🔮 Future Improvements
-
-- Advanced search & filtering system  
-- Image upload functionality  
-- User profile dashboard  
-- Bookmark / Favorites feature  
-- Backend integration using Node.js  
-- Full-stack transition with database scaling  
-
----
-
-## 🌟 Project Vision
-
-This project marks one of my strongest frontend works so far.  
-As I continue learning full-stack development, I plan to expand this into a more scalable and feature-rich platform.
-
----
-
-### ⭐ If you like this project, consider giving it a star!
-
+Made by [Ganath Avinash](https://github.com/Ganath-Avinash). The pictures were collected for a course project and belong to their owners. Please don't reuse them from here.
