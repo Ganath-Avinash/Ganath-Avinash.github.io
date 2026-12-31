@@ -2,6 +2,8 @@
 
 **A wallpaper and stock image site with more than 300 pictures, sorted by theme.** My capstone project for the User Interface Design course.
 
+**[Visit the site](https://ganathavinash.me)**
+
 - **Themes:** nature, games, anime, aesthetic, and transparent PNGs, with one page that shows everything
 - **Accounts:** sign-up and log-in with Firebase
 - **Contact form:** sends through Web3Forms, so no server is needed
